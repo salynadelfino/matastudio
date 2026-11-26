@@ -1,0 +1,525 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<title>MATA Studio — Brand Guidelines</title>
+<style>
+@font-face { font-family: 'Bodoni Moda'; src: url('file:///home/user/matastudio/brand/fonts/bodoni-moda-latin-opsz-normal.woff2'); font-weight: 400 900; font-style: normal; }
+@font-face { font-family: 'Bodoni Moda'; src: url('file:///home/user/matastudio/brand/fonts/bodoni-moda-latin-opsz-italic.woff2'); font-weight: 400 900; font-style: italic; }
+@font-face { font-family: 'Hanken Grotesk'; src: url('file:///home/user/matastudio/brand/fonts/hanken-grotesk-latin-wght-normal.woff2'); font-weight: 100 900; }
+
+:root {
+  --paper: #f7f5f1; --bone: #e7e3dd; --stone: #8b877f; --muted: #6d6a64;
+  --ink: #141413; --night: #121211; --sage: #b4b4a1; --sage-deep: #8f907b; --error: #9a4b3a;
+  --line: rgba(20, 20, 19, 0.14); --line-l: rgba(247, 245, 241, 0.18);
+  --serif: 'Bodoni Moda', Didot, Georgia, serif;
+  --sans: 'Hanken Grotesk', 'Helvetica Neue', Arial, sans-serif;
+  --L: file:///home/user/matastudio/brand/logos/;
+}
+@page { size: 1920px 1080px; margin: 0; }
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body { font-family: var(--sans); font-weight: 350; color: var(--ink); -webkit-font-smoothing: antialiased; }
+img { display: block; }
+
+.slide { width: 1920px; height: 1080px; position: relative; overflow: hidden; background: var(--paper); page-break-after: always; break-after: page; }
+.slide:last-child { page-break-after: auto; break-after: auto; }
+.night { background: var(--night); color: var(--paper); }
+.bone { background: var(--bone); }
+
+/* Type */
+.micro { font-family: var(--sans); font-size: 15px; font-weight: 450; letter-spacing: 0.26em; text-transform: uppercase; line-height: 1.6; }
+.hl { font-family: var(--serif); font-weight: 400; font-variation-settings: 'opsz' 22; text-transform: uppercase; line-height: 1.02; margin: 0; letter-spacing: 0; }
+.hl em { font-style: italic; text-transform: none; letter-spacing: -0.01em; }
+.hl-xl { font-size: 112px; }
+.hl-l { font-size: 88px; }
+.hl-m { font-size: 64px; }
+.hl-s { font-size: 40px; }
+.lede { font-family: var(--serif); font-variation-settings: 'opsz' 22; font-size: 34px; line-height: 1.4; margin: 0; }
+.body { font-size: 22px; line-height: 1.65; margin: 0; }
+.muted { color: var(--muted); }
+.night .muted { color: rgba(247, 245, 241, 0.66); }
+.wm { font-family: var(--serif); font-weight: 400; font-variation-settings: 'opsz' 96; letter-spacing: -0.045em; line-height: 1; }
+
+/* Frame: running header/footer */
+.frame-top, .frame-bot { position: absolute; left: 112px; right: 112px; display: flex; justify-content: space-between; align-items: center; }
+.frame-top { top: 64px; }
+.frame-bot { bottom: 56px; }
+.frame-top .micro, .frame-bot .micro { font-size: 13px; color: var(--muted); }
+.night .frame-top .micro, .night .frame-bot .micro { color: rgba(247, 245, 241, 0.55); }
+.on-photo .micro { color: rgba(247, 245, 241, 0.8) !important; }
+
+.rule { height: 1px; background: var(--line); }
+.night .rule { background: var(--line-l); }
+
+.content { position: absolute; left: 112px; right: 112px; top: 168px; bottom: 136px; }
+.cols { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); grid-template-rows: minmax(0, 1fr); column-gap: 32px; }
+
+.photo { width: 100%; height: 100%; min-height: 0; min-width: 0; object-fit: cover; }
+.shade { position: absolute; inset: 0; background: rgba(0, 0, 0, 0.22); }
+</style>
+</head>
+<body>
+
+<!-- 01 COVER -->
+<section class="slide night on-photo">
+  <img class="photo" src="file:///home/user/matastudio/brand/photography/hero-hand-over-eye-bw.jpg" alt="" style="position:absolute;inset:0;object-position:55% 40%">
+  <div class="shade"></div>
+  <div class="frame-top"><span class="micro">MATA Studio — Dubai</span><span class="micro">Edition 01 · 2026</span></div>
+  <div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;">
+    <span class="wm" style="font-size:600px;color:var(--paper);transform:translateY(-4%)">mata</span>
+  </div>
+  <div class="frame-bot"><span class="micro">Brand guidelines</span><span class="micro">Change the way you’re seen</span></div>
+</section>
+
+<!-- 02 CONTENTS -->
+<section class="slide">
+  <div class="frame-top"><span class="micro">MATA Studio — Brand guidelines</span><span class="micro">02</span></div>
+  <div class="content cols" style="align-items:start">
+    <div style="grid-column:1/span 5">
+      <p class="micro muted" style="margin:0 0 40px">Contents</p>
+      <h2 class="hl hl-l">Inside<br><em>the guidelines.</em></h2>
+      <p class="body muted" style="margin-top:48px;max-width:30ch">How MATA looks, sounds and shows up, so everything we make feels like it came from the same studio.</p>
+    </div>
+    <ol style="grid-column:7/-1;list-style:none;margin:0;padding:0;border-top:1px solid var(--line)">
+      <li class="toc"><span class="micro muted">01</span><span>Essence</span><span class="micro muted">03</span></li>
+      <li class="toc"><span class="micro muted">02</span><span>Personality <em>&amp; voice</em></span><span class="micro muted">04</span></li>
+      <li class="toc"><span class="micro muted">03</span><span>Logo</span><span class="micro muted">07</span></li>
+      <li class="toc"><span class="micro muted">04</span><span>Colour</span><span class="micro muted">10</span></li>
+      <li class="toc"><span class="micro muted">05</span><span>Typography</span><span class="micro muted">12</span></li>
+      <li class="toc"><span class="micro muted">06</span><span>Photography</span><span class="micro muted">14</span></li>
+      <li class="toc"><span class="micro muted">07</span><span>Layout <em>&amp; elements</em></span><span class="micro muted">15</span></li>
+      <li class="toc"><span class="micro muted">08</span><span>In <em>use</em></span><span class="micro muted">16</span></li>
+    </ol>
+  </div>
+  <style>
+    .toc { display: grid; grid-template-columns: 80px 1fr auto; align-items: baseline; padding: 22px 0; border-bottom: 1px solid var(--line); font-family: var(--serif); font-variation-settings: 'opsz' 22; font-size: 40px; text-transform: uppercase; line-height: 1.1; }
+    .toc em { text-transform: none; }
+  </style>
+</section>
+
+<!-- 03 ESSENCE -->
+<section class="slide night">
+  <div class="frame-top"><span class="micro">01 — Essence</span><span class="micro">03</span></div>
+  <div class="content cols" style="align-items:center">
+    <div style="grid-column:1/span 6">
+      <div style="font-family:var(--serif);font-style:italic;font-variation-settings:'opsz' 96;font-size:260px;line-height:1;letter-spacing:-0.03em">ma·ta</div>
+      <div class="rule" style="margin:40px 0 24px;max-width:640px"></div>
+      <p class="micro muted" style="margin:0">Indonesian, noun — eye</p>
+    </div>
+    <div style="grid-column:8/-1">
+      <h2 class="hl hl-m">A different<br><em>perspective.</em></h2>
+      <p class="lede" style="margin-top:44px">MATA is the Indonesian word for eye. A simple word with a bigger idea behind it: the way we see things shapes the way we understand them.</p>
+      <p class="body muted" style="margin-top:28px">An independent digital marketing studio in Dubai, helping ambitious businesses build brands people notice, trust and remember.</p>
+      <div class="rule" style="margin:44px 0 20px"></div>
+      <p class="micro muted" style="margin:0 0 8px">Tagline</p>
+      <p style="margin:0;font-family:var(--serif);font-variation-settings:'opsz' 22;font-size:40px">Change the way <em>you’re seen.</em></p>
+    </div>
+  </div>
+  <div class="frame-bot"><span class="micro">MATA Studio — Brand guidelines</span><span class="micro">Edition 01</span></div>
+</section>
+
+<!-- 04 PERSONALITY -->
+<section class="slide">
+  <div class="frame-top"><span class="micro">02 — Personality &amp; voice</span><span class="micro">04</span></div>
+  <div class="content">
+    <h2 class="hl hl-l">Who<br><em>we are.</em></h2>
+    <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:40px;margin-top:72px">
+      <div class="trait"><p class="micro muted">i.</p><h3>Considered</h3><p>Every choice has a reason. We'd rather do fewer things properly.</p></div>
+      <div class="trait"><p class="micro muted">ii.</p><h3>Commercial</h3><p>Marketing has to work, not just look good. We think about the result first.</p></div>
+      <div class="trait"><p class="micro muted">iii.</p><h3>Personal</h3><p>Founder-led and hands-on. No layers between clients and the people doing the work.</p></div>
+      <div class="trait"><p class="micro muted">iv.</p><h3>Understated</h3><p>Editorial and quietly confident. The work does the talking.</p></div>
+    </div>
+    <div class="rule" style="margin:64px 0 28px"></div>
+    <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:40px">
+      <p class="pair">Editorial, <span>not corporate</span></p>
+      <p class="pair">Confident, <span>not arrogant</span></p>
+      <p class="pair">Personal, <span>not casual</span></p>
+      <p class="pair">Distinctive, <span>not decorative</span></p>
+    </div>
+  </div>
+  <style>
+    .trait { border-top: 1px solid var(--ink); padding-top: 24px; }
+    .trait p.micro { margin: 0 0 40px; font-family: var(--serif); font-style: italic; font-size: 24px; letter-spacing: 0; text-transform: none; }
+    .trait h3 { margin: 0 0 16px; font-family: var(--serif); font-variation-settings: 'opsz' 22; font-weight: 400; font-size: 44px; text-transform: uppercase; }
+    .trait p:last-child { margin: 0; font-size: 21px; line-height: 1.6; color: var(--muted); }
+    .pair { margin: 0; font-family: var(--serif); font-variation-settings: 'opsz' 22; font-size: 30px; }
+    .pair span { font-style: italic; color: var(--muted); }
+  </style>
+  <div class="frame-bot"><span class="micro">MATA Studio — Brand guidelines</span><span class="micro">Edition 01</span></div>
+</section>
+
+<!-- 05 VOICE -->
+<section class="slide bone">
+  <div class="frame-top"><span class="micro">02 — Personality &amp; voice</span><span class="micro">05</span></div>
+  <div class="content cols">
+    <div style="grid-column:1/span 5">
+      <h2 class="hl hl-l">How<br><em>we sound.</em></h2>
+      <ul class="rules">
+        <li>We write as <em>we</em>, speaking to <em>you</em>. Warm, plain and confident.</li>
+        <li>Short sentences. British spelling: optimisation, colour.</li>
+        <li>Say what we do in concrete terms. Never promise results we can't evidence.</li>
+        <li>No emoji, no exclamation marks, no “take you to the next level”.</li>
+      </ul>
+    </div>
+    <div style="grid-column:7/-1;display:flex;flex-direction:column;justify-content:center;gap:44px">
+      <p class="micro" style="margin:0;color:var(--ink)">In our own words</p>
+      <blockquote class="q">“Every business has a story. How it’s told, where it shows up and the impression it leaves make all the difference.”</blockquote>
+      <blockquote class="q">“Independent by nature. Considered by design. Based in Dubai, with a perspective that extends beyond it.”</blockquote>
+      <blockquote class="q">“Tell us a little about your business. We’ll take it from there.”</blockquote>
+    </div>
+  </div>
+  <style>
+    .rules { list-style: none; margin: 64px 0 0; padding: 0; display: grid; gap: 22px; }
+    .rules li { font-size: 22px; line-height: 1.6; padding-left: 36px; position: relative; }
+    .rules li::before { content: ''; position: absolute; left: 0; top: 0.8em; width: 18px; height: 1px; background: var(--ink); }
+    .rules em { font-family: var(--serif); font-size: 1.1em; }
+    .q { margin: 0; padding-left: 32px; border-left: 1px solid var(--ink); font-family: var(--serif); font-variation-settings: 'opsz' 22; font-size: 36px; line-height: 1.35; }
+  </style>
+  <div class="frame-bot"><span class="micro">MATA Studio — Brand guidelines</span><span class="micro">Edition 01</span></div>
+</section>
+
+<!-- 06 HEADLINE SYSTEM -->
+<section class="slide">
+  <div class="frame-top"><span class="micro">02 — Personality &amp; voice</span><span class="micro">06</span></div>
+  <div class="content cols">
+    <div style="grid-column:1/span 9;display:flex;flex-direction:column;justify-content:center">
+      <p class="micro muted" style="margin:0 0 36px">The headline system</p>
+      <h2 class="hl" style="font-size:124px;line-height:1;white-space:nowrap">Change the way<br><em>you’re seen.</em></h2>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:40px;margin-top:56px">
+        <div class="anno"><p class="micro">Line one</p><p>An uppercase phrase. Bodoni Moda, regular, optical size 22.</p></div>
+        <div class="anno"><p class="micro">Line two</p><p>A lowercase italic phrase that completes the thought.</p></div>
+      </div>
+    </div>
+    <div style="grid-column:10/-1;display:flex;flex-direction:column;justify-content:center;gap:36px;border-left:1px solid var(--line);padding-left:40px">
+      <p class="hl hl-s">A different<br><em>perspective.</em></p>
+      <p class="hl hl-s">It starts with<br><em>a conversation.</em></p>
+      <p class="hl hl-s">More than marketing.<br><em>A little more perspective.</em></p>
+    </div>
+  </div>
+  <style>
+    .anno { border-top: 1px solid var(--ink); padding-top: 18px; }
+    .anno p { margin: 0; font-size: 20px; line-height: 1.55; color: var(--muted); }
+    .anno p.micro { color: var(--ink); margin-bottom: 8px; font-size: 13px; }
+  </style>
+  <div class="frame-bot"><span class="micro">MATA Studio — Brand guidelines</span><span class="micro">Edition 01</span></div>
+</section>
+
+<!-- 07 LOGO PRIMARY -->
+<section class="slide">
+  <div class="frame-top"><span class="micro">03 — Logo</span><span class="micro">07</span></div>
+  <div class="content cols">
+    <div style="grid-column:1/span 4;display:flex;flex-direction:column;justify-content:center">
+      <h2 class="hl hl-l">The<br><em>wordmark.</em></h2>
+      <p class="body muted" style="margin-top:40px">Always lowercase <em style="font-family:var(--serif);color:var(--ink)">mata</em>, set in Bodoni Moda at optical size 96 with tight tracking. Use the supplied files. Never retype it.</p>
+      <div class="rule" style="margin:40px 0 20px"></div>
+      <p class="micro" style="margin:0 0 8px">Clear space</p>
+      <p class="body muted">Keep the height of the <em style="font-family:var(--serif)">a</em> (marked <em style="font-family:var(--serif)">x</em>) clear on every side.</p>
+    </div>
+    <div style="grid-column:6/-1;display:flex;align-items:center;justify-content:center">
+      <div class="cs">
+        <img src="file:///home/user/matastudio/brand/logos/mata-wordmark-ink.svg" style="width:860px" alt="mata wordmark">
+        <span class="x" style="top:-84px;left:50%;transform:translateX(-50%)">x</span>
+        <span class="x" style="bottom:-84px;left:50%;transform:translateX(-50%)">x</span>
+        <span class="x" style="left:-80px;top:50%;transform:translateY(-50%)">x</span>
+        <span class="x" style="right:-80px;top:50%;transform:translateY(-50%)">x</span>
+      </div>
+    </div>
+  </div>
+  <style>
+    .cs { position: relative; padding: 0; outline: 1px dashed rgba(20, 20, 19, 0.35); outline-offset: 128px; }
+    .x { position: absolute; font-family: var(--serif); font-style: italic; font-size: 34px; color: var(--muted); }
+  </style>
+  <div class="frame-bot"><span class="micro">MATA Studio — Brand guidelines</span><span class="micro">Edition 01</span></div>
+</section>
+
+<!-- 08 LOGO LOCKUPS -->
+<section class="slide">
+  <div class="frame-top"><span class="micro">03 — Logo</span><span class="micro">08</span></div>
+  <div class="content" style="display:grid;grid-template-columns:1.25fr 1fr;grid-template-rows:repeat(2,minmax(0,1fr));gap:28px">
+    <div class="lk" style="background:var(--night);grid-row:span 2">
+      <img src="file:///home/user/matastudio/brand/logos/mata-wordmark-paper.svg" style="width:72%">
+      <p class="micro lk-c" style="color:rgba(247,245,241,.6)">Primary wordmark · paper on night</p>
+    </div>
+    <div class="lk" style="background:var(--bone)">
+      <img src="file:///home/user/matastudio/brand/logos/mata-studio-lockup-ink.svg" style="width:72%">
+      <p class="micro lk-c">Studio lockup · sign-offs, decks, documents</p>
+    </div>
+    <div class="lk" style="background:var(--paper);outline:1px solid var(--line);outline-offset:-1px;display:grid;grid-template-columns:1fr auto;align-items:center;padding:0 72px">
+      <img src="file:///home/user/matastudio/brand/logos/mata-nav-lockup-ink.svg" style="width:340px">
+      <img src="file:///home/user/matastudio/brand/logos/mata-monogram.svg" style="width:150px">
+      <p class="micro lk-c">Nav lockup · small sizes &nbsp;&nbsp;/&nbsp;&nbsp; Monogram · favicons, avatars</p>
+    </div>
+  </div>
+  <style>
+    .lk { position: relative; display: flex; align-items: center; justify-content: center; }
+    .lk-c { position: absolute; left: 32px; bottom: 22px; margin: 0; font-size: 12px; color: var(--muted); }
+  </style>
+  <div class="frame-bot"><span class="micro">MATA Studio — Brand guidelines</span><span class="micro">Edition 01</span></div>
+</section>
+
+<!-- 09 LOGO USAGE -->
+<section class="slide">
+  <div class="frame-top"><span class="micro">03 — Logo</span><span class="micro">09</span></div>
+  <div class="content cols">
+    <div style="grid-column:1/span 5;display:flex;flex-direction:column;gap:22px">
+      <h2 class="hl hl-m">Using<br><em>the logo.</em></h2>
+      <div style="position:relative;height:270px;overflow:hidden;margin-top:4px">
+        <img class="photo" src="file:///home/user/matastudio/brand/photography/hero-hand-over-eye-bw.jpg" style="object-position:55% 40%">
+        <div class="shade"></div>
+        <img src="file:///home/user/matastudio/brand/logos/mata-wordmark-paper.svg" style="position:absolute;left:50%;top:50%;width:64%;transform:translate(-50%,-50%)">
+      </div>
+      <p class="body muted" style="font-size:19px">Over photography, use the paper wordmark and darken the image by about 18% behind it. Two inks only: ink on light grounds, paper on night and photographs.</p>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:24px">
+        <div class="anno2"><p class="micro">Minimum size</p><p>Wordmark 64px on screen, 20mm in print. Smaller: use the monogram.</p></div>
+        <div class="anno2"><p class="micro">Motion</p><p>On screen it opens like an eye and blinks once. Never loop it.</p></div>
+      </div>
+    </div>
+    <div style="grid-column:7/-1;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:repeat(2,minmax(0,1fr));gap:24px">
+      <div class="dont"><span class="wm" style="font-size:110px;transform:scaleX(1.4);display:inline-block">mata</span><p class="micro">✕ Don’t stretch or squash</p></div>
+      <div class="dont"><span class="wm" style="font-size:130px;color:var(--sage)">mata</span><p class="micro">✕ Don’t recolour, sage included</p></div>
+      <div class="dont"><span class="wm" style="font-size:130px;color:transparent;-webkit-text-stroke:1.5px var(--ink)">mata</span><p class="micro">✕ Don’t outline</p></div>
+      <div class="dont"><span class="wm" style="font-size:104px;letter-spacing:0">MATA</span><p class="micro">✕ Don’t retype or set in capitals</p></div>
+    </div>
+  </div>
+  <style>
+    .anno2 { border-top: 1px solid var(--ink); padding-top: 14px; }
+    .anno2 p { margin: 0; font-size: 18px; line-height: 1.5; color: var(--muted); }
+    .anno2 p.micro { color: var(--ink); font-size: 12px; margin-bottom: 6px; }
+    .dont { position: relative; background: var(--bone); display: flex; align-items: center; justify-content: center; }
+    .dont p { position: absolute; left: 24px; bottom: 18px; margin: 0; font-size: 12px; color: var(--error); }
+  </style>
+  <div class="frame-bot"><span class="micro">MATA Studio — Brand guidelines</span><span class="micro">Edition 01</span></div>
+</section>
+
+<!-- 10 COLOUR -->
+<section class="slide">
+  <div class="frame-top"><span class="micro">04 — Colour</span><span class="micro">10</span></div>
+  <div class="content" style="display:flex;flex-direction:column">
+    <div style="display:flex;justify-content:space-between;align-items:end">
+      <h2 class="hl hl-m">Monochrome,<br><em>with one quiet accent.</em></h2>
+      <p class="body muted" style="max-width:34ch;font-size:20px">Paper and night do most of the work. Sage is used sparingly, at most once per view.</p>
+    </div>
+    <div style="flex:1;display:grid;grid-template-columns:1.9fr 1.4fr 1.1fr 1.05fr;gap:0;margin-top:48px">
+      <div class="sw" style="background:var(--paper);outline:1px solid var(--line);outline-offset:-1px"><b>Paper</b><span>#F7F5F1<br>RGB 247 245 241</span><i>Grounds, type on dark</i></div>
+      <div class="sw" style="background:var(--night);color:var(--paper)"><b>Night</b><span>#121211<br>RGB 18 18 17</span><i>Dark bands, footer</i></div>
+      <div class="sw" style="background:var(--bone)"><b>Bone</b><span>#E7E3DD<br>RGB 231 227 221</span><i>Alternate sections</i></div>
+      <div class="sw" style="background:var(--sage)"><b>Sage</b><span>#B4B4A1<br>RGB 180 180 161</span><i>The accent</i></div>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(5,1fr);gap:24px;margin-top:28px">
+      <div class="chip"><span style="background:var(--ink)"></span><p><b>Ink</b> #141413<br>Text and logo</p></div>
+      <div class="chip"><span style="background:var(--muted)"></span><p><b>Muted</b> #6D6A64<br>Secondary text</p></div>
+      <div class="chip"><span style="background:var(--stone)"></span><p><b>Stone</b> #8B877F<br>Non-text marks</p></div>
+      <div class="chip"><span style="background:var(--sage-deep)"></span><p><b>Sage deep</b> #8F907B<br>Hover, pressed</p></div>
+      <div class="chip"><span style="background:var(--error)"></span><p><b>Error</b> #9A4B3A<br>Form errors only</p></div>
+    </div>
+  </div>
+  <style>
+    .sw { position: relative; padding: 32px; display: flex; flex-direction: column; justify-content: flex-end; gap: 6px; }
+    .sw b { font-family: var(--serif); font-variation-settings: 'opsz' 22; font-weight: 400; font-size: 44px; text-transform: uppercase; }
+    .sw span { font-size: 14px; letter-spacing: 0.1em; line-height: 1.5; text-transform: uppercase; font-weight: 450; }
+    .sw i { position: absolute; top: 28px; left: 32px; font-family: var(--serif); font-size: 22px; }
+    .chip { display: flex; gap: 16px; align-items: center; }
+    .chip span { width: 56px; height: 56px; flex: none; }
+    .chip p { margin: 0; font-size: 16px; line-height: 1.45; color: var(--muted); }
+    .chip b { color: var(--ink); font-weight: 500; }
+  </style>
+  <div class="frame-bot"><span class="micro">MATA Studio — Brand guidelines</span><span class="micro">Proportion: paper 60 · night 25 · bone 10 · sage 5</span></div>
+</section>
+
+<!-- 11 COLOUR PAIRINGS -->
+<section class="slide bone">
+  <div class="frame-top"><span class="micro">04 — Colour</span><span class="micro">11</span></div>
+  <div class="content cols">
+    <div style="grid-column:1/span 4">
+      <h2 class="hl hl-m">Readable<br><em>pairings.</em></h2>
+      <p class="body muted" style="margin-top:36px;font-size:20px">Every text pairing meets WCAG AA (4.5:1) at body size. Ratios are calculated from the exact values.</p>
+      <p class="body" style="margin-top:28px;font-size:20px">Text on sage is always ink. Paper on sage looks soft but is hard to read, so never use it.</p>
+    </div>
+    <div style="grid-column:6/-1;display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(2,minmax(0,1fr));gap:20px">
+      <div class="pr" style="background:var(--paper);color:var(--ink)"><b>Aa</b><p>Ink on paper</p><span>16.9 : 1 · AAA</span></div>
+      <div class="pr" style="background:var(--night);color:var(--paper)"><b>Aa</b><p>Paper on night</p><span>17.2 : 1 · AAA</span></div>
+      <div class="pr" style="background:var(--sage);color:var(--ink)"><b>Aa</b><p>Ink on sage</p><span>8.8 : 1 · AAA</span></div>
+      <div class="pr" style="background:var(--paper);color:var(--muted)"><b>Aa</b><p>Muted on paper</p><span>4.9 : 1 · AA</span></div>
+      <div class="pr" style="background:var(--paper);color:var(--muted);outline:1px solid rgba(20,20,19,.14);outline-offset:-1px;background:#e7e3dd"><b>Aa</b><p>Muted on bone</p><span>4.2 : 1 · large text only</span></div>
+      <div class="pr" style="background:var(--sage);color:var(--paper)"><b>Aa</b><p>Paper on sage</p><span style="color:var(--ink)">1.9 : 1 · ✕ avoid</span></div>
+    </div>
+  </div>
+  <style>
+    .pr { padding: 28px 30px; display: flex; flex-direction: column; justify-content: space-between; }
+    .pr b { font-family: var(--serif); font-variation-settings: 'opsz' 22; font-weight: 400; font-size: 96px; line-height: 1; }
+    .pr p { margin: 0; font-family: var(--serif); font-size: 26px; }
+    .pr span { font-size: 14px; letter-spacing: 0.18em; text-transform: uppercase; font-weight: 450; }
+  </style>
+  <div class="frame-bot"><span class="micro">MATA Studio — Brand guidelines</span><span class="micro">Edition 01</span></div>
+</section>
+
+<!-- 12 TYPEFACES -->
+<section class="slide">
+  <div class="frame-top"><span class="micro">05 — Typography</span><span class="micro">12</span></div>
+  <div class="content" style="display:grid;grid-template-columns:1.15fr 1fr;gap:72px">
+    <div class="tf">
+      <p class="micro muted">Display · Bodoni Moda</p>
+      <div class="aa" style="font-family:var(--serif);font-variation-settings:'opsz' 96">Aa<em>a</em></div>
+      <p class="glyphs" style="font-family:var(--serif);font-variation-settings:'opsz' 22">ABCDEFGHIJKLMNOPQRSTUVWXYZ<br>abcdefghijklmnopqrstuvwxyz <em>abcdefghijklm</em><br>0123456789 &amp; ’ · —</p>
+      <p class="tf-use">A high-contrast didone for the wordmark, headlines, titles and ledes. Regular (400) only. Set the optical size: 96 for the wordmark, 22 for headlines, so the hairlines hold.</p>
+    </div>
+    <div class="tf">
+      <p class="micro muted">Text · Hanken Grotesk</p>
+      <div class="aa" style="font-family:var(--sans);font-weight:350">Aa</div>
+      <p class="glyphs" style="font-family:var(--sans);font-weight:350">ABCDEFGHIJKLMNOPQRSTUVWXYZ<br>abcdefghijklmnopqrstuvwxyz<br>0123456789 &amp; ’ · —</p>
+      <p class="tf-use">A clean grotesque for reading and labels. Light (350) for text, 450 for small tracked capitals. No bold.</p>
+    </div>
+  </div>
+  <style>
+    .tf { border-top: 1px solid var(--ink); padding-top: 24px; }
+    .tf .micro { margin: 0; font-size: 13px; }
+    .aa { font-size: 300px; line-height: 1; margin: 12px 0 8px; letter-spacing: -0.03em; }
+    .aa em { font-style: italic; }
+    .glyphs { margin: 0; font-size: 30px; line-height: 1.45; letter-spacing: 0.02em; }
+    .glyphs em { font-style: italic; }
+    .tf-use { margin: 32px 0 0; font-size: 20px; line-height: 1.6; color: var(--muted); max-width: 46ch; }
+  </style>
+  <div class="frame-bot"><span class="micro">MATA Studio — Brand guidelines</span><span class="micro">Both typefaces are free under the SIL Open Font License</span></div>
+</section>
+
+<!-- 13 HIERARCHY -->
+<section class="slide">
+  <div class="frame-top"><span class="micro">05 — Typography</span><span class="micro">13</span></div>
+  <div class="content">
+    <h2 class="hl hl-m" style="margin-bottom:40px">Type<br><em>hierarchy.</em></h2>
+    <div class="ts"><span class="micro muted">Headline</span><span class="hl" style="font-size:64px">Good marketing.</span><span class="spec">Bodoni Moda 400 · uppercase · opsz 22 · 64 / 66</span></div>
+    <div class="ts"><span class="micro muted">Headline italic</span><span class="hl" style="font-size:64px"><em>considered from every angle.</em></span><span class="spec">Bodoni Moda italic 400 · opsz 22 · 64 / 66</span></div>
+    <div class="ts"><span class="micro muted">Title</span><span class="hl" style="font-size:40px">Brand &amp; <em>strategy</em></span><span class="spec">Bodoni Moda 400 · 28–46 / 1.1</span></div>
+    <div class="ts"><span class="micro muted">Lede</span><span style="font-family:var(--serif);font-variation-settings:'opsz' 22;font-size:28px">Every business has a story.</span><span class="spec">Bodoni Moda 400 · 22 / 32</span></div>
+    <div class="ts"><span class="micro muted">Body</span><span style="font-size:20px;font-weight:350">Tell us a little about your business. We’ll take it from there.</span><span class="spec">Hanken Grotesk 350 · 16 / 27</span></div>
+    <div class="ts"><span class="micro muted">Label</span><span class="micro" style="font-size:14px">Selected work</span><span class="spec">Hanken Grotesk 450 · caps · +0.24em · 10.5</span></div>
+  </div>
+  <style>
+    .ts { display: grid; grid-template-columns: 240px 1fr 440px; align-items: baseline; gap: 32px; padding: 16px 0; border-top: 1px solid var(--line); }
+    .ts .micro.muted { font-size: 12px; }
+    .spec { font-size: 15px; color: var(--muted); text-align: right; }
+  </style>
+  <div class="frame-bot"><span class="micro">MATA Studio — Brand guidelines</span><span class="micro">Sizes in px, web</span></div>
+</section>
+
+<!-- 14 PHOTOGRAPHY -->
+<section class="slide night">
+  <div class="frame-top"><span class="micro">06 — Photography</span><span class="micro">14</span></div>
+  <div class="content" style="display:grid;grid-template-columns:1.05fr 1fr 0.95fr;grid-template-rows:repeat(2,minmax(0,1fr));gap:20px">
+    <img class="photo" style="grid-row:span 2" src="file:///home/user/matastudio/brand/photography/studio-walk-bw.jpg" alt="">
+    <img class="photo" src="file:///home/user/matastudio/brand/photography/camera-raised-bw.jpg" style="object-position:62% 50%" alt="">
+    <div style="grid-row:span 2;padding-left:24px;display:flex;flex-direction:column;justify-content:center">
+      <h2 class="hl hl-m">Black <em>&amp;</em><br><em>white, always.</em></h2>
+      <p class="body muted" style="margin-top:32px;font-size:19px">People at work, caught in motion. Blurred hands, a raised camera, a laugh on the phone. Plain warm walls, black tailoring, gold jewellery.</p>
+      <div class="rule" style="margin:32px 0 18px"></div>
+      <p class="micro" style="margin:0 0 6px;font-size:12px">Treatment</p>
+      <p class="body muted" style="font-size:17px">Greyscale · contrast ×1.12 · brightness ×0.96 · film grain at 28%</p>
+      <div class="rule" style="margin:24px 0 18px"></div>
+      <p class="micro" style="margin:0 0 6px;font-size:12px">Never</p>
+      <p class="body muted" style="font-size:17px">Colour photos, handshakes, office stock, skylines, screens full of charts.</p>
+    </div>
+    <img class="photo" src="file:///home/user/matastudio/brand/photography/on-the-phone-bw.jpg" style="object-position:50% 30%" alt="">
+  </div>
+  <div class="frame-bot"><span class="micro">MATA Studio — Brand guidelines</span><span class="micro">Edition 01</span></div>
+</section>
+
+<!-- 15 LAYOUT & ELEMENTS -->
+<section class="slide">
+  <div class="frame-top"><span class="micro">07 — Layout &amp; elements</span><span class="micro">15</span></div>
+  <div class="content cols">
+    <div style="grid-column:1/span 5">
+      <h2 class="hl hl-m">Space,<br><em>hairlines, square corners.</em></h2>
+      <ul class="rules" style="margin-top:44px">
+        <li>A 12-column grid, 24px gutters, up to 1440px wide.</li>
+        <li>Generous sections: 80–152px of vertical padding.</li>
+        <li>Separate with hairline rules and whitespace. Never cards, boxes or shadows.</li>
+        <li>Square corners everywhere: buttons, photos, fields.</li>
+        <li>A fine paper grain over every page (6%).</li>
+      </ul>
+    </div>
+    <div style="grid-column:7/-1;display:flex;flex-direction:column;gap:36px;justify-content:center">
+      <div class="grid12">
+        <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+      </div>
+      <div style="display:flex;gap:24px;align-items:center;flex-wrap:wrap">
+        <span class="btn">Let’s talk</span>
+        <span class="btn btn-ink">Send enquiry</span>
+        <span class="micro" style="font-size:13px;border-bottom:1px solid var(--ink);padding-bottom:4px">Visit the site</span>
+      </div>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:28px">
+        <div class="fld"><p class="micro">Name *</p><div>Salyna Delfino</div></div>
+        <div class="fld"><p class="micro">Company <span style="letter-spacing:0;text-transform:none">(optional)</span></p><div>&nbsp;</div></div>
+      </div>
+      <div style="display:flex;gap:16px;align-items:center">
+        <span class="tag tag-sage">MATA Studio</span>
+        <span class="tag">Founder experience</span>
+        <span class="body muted" style="font-size:16px">Attribution tags on case studies</span>
+      </div>
+    </div>
+  </div>
+  <style>
+    .grid12 { display: grid; grid-template-columns: repeat(12, 1fr); gap: 14px; height: 150px; }
+    .grid12 span { background: rgba(180, 180, 161, 0.35); }
+    .btn { display: inline-block; padding: 22px 40px; background: var(--sage); color: var(--ink); font-size: 14px; font-weight: 450; letter-spacing: 0.26em; text-transform: uppercase; }
+    .btn-ink { background: var(--ink); color: var(--paper); }
+    .fld .micro { margin: 0 0 6px; font-size: 12px; color: var(--muted); }
+    .fld div { font-family: var(--serif); font-size: 24px; padding-bottom: 10px; border-bottom: 1px solid rgba(20, 20, 19, 0.35); }
+    .tag { font-size: 12px; font-weight: 450; letter-spacing: 0.22em; text-transform: uppercase; padding: 8px 12px; border: 1px solid var(--line); }
+    .tag-sage { background: var(--sage); border-color: var(--sage); }
+  </style>
+  <div class="frame-bot"><span class="micro">MATA Studio — Brand guidelines</span><span class="micro">Edition 01</span></div>
+</section>
+
+<!-- 16 IN USE -->
+<section class="slide bone">
+  <div class="frame-top"><span class="micro">08 — In use</span><span class="micro">16</span></div>
+  <div class="content" style="display:grid;grid-template-columns:1.55fr 1fr;gap:48px">
+    <div style="display:flex;flex-direction:column;gap:18px">
+      <div class="browser"><div class="bar"><i></i><i></i><i></i></div><img src="file:///home/user/matastudio/brand/photography/website-hero-screenshot.png" style="width:100%" alt=""></div>
+      <p class="micro" style="margin:0;font-size:12px;color:var(--muted)">Website · hero</p>
+    </div>
+    <div style="display:grid;grid-template-rows:auto auto;gap:36px;align-content:center">
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:20px">
+        <div class="card" style="background:var(--night);display:flex;align-items:center;justify-content:center"><img src="file:///home/user/matastudio/brand/logos/mata-wordmark-paper.svg" style="width:62%"></div>
+        <div class="card" style="background:var(--paper);padding:26px;display:flex;flex-direction:column;justify-content:space-between">
+          <div><p style="margin:0;font-family:var(--serif);font-size:22px;text-transform:uppercase">Salyna Delfino</p><p style="margin:2px 0 0;font-family:var(--serif);font-style:italic;font-size:17px;color:var(--muted)">founder</p></div>
+          <div style="display:flex;justify-content:space-between;align-items:end"><p class="micro" style="margin:0;font-size:9px">Dubai, UAE</p><img src="file:///home/user/matastudio/brand/logos/mata-monogram.svg" style="width:34px"></div>
+        </div>
+        <p class="micro" style="margin:0;font-size:12px;color:var(--muted);grid-column:span 2">Business card · 85 × 55 mm</p>
+      </div>
+      <div style="display:grid;grid-template-columns:auto 1fr;gap:24px;align-items:end">
+        <div class="post">
+          <img class="photo" src="file:///home/user/matastudio/brand/photography/camera-raised-bw.jpg" style="object-position:62% 50%" alt="">
+          <div class="shade"></div>
+          <p class="hl" style="position:absolute;left:24px;bottom:22px;font-size:34px;color:var(--paper);line-height:1.04">A different<br><em>perspective.</em></p>
+          <img src="file:///home/user/matastudio/brand/logos/mata-nav-lockup-paper.svg" style="position:absolute;left:24px;top:22px;width:110px">
+        </div>
+        <p class="micro" style="margin:0;font-size:12px;color:var(--muted)">Social post · 1:1</p>
+      </div>
+    </div>
+  </div>
+  <style>
+    .browser { background: var(--paper); box-shadow: 0 0 0 1px rgba(20, 20, 19, 0.12); }
+    .bar { height: 34px; display: flex; gap: 8px; align-items: center; padding: 0 14px; border-bottom: 1px solid var(--line); }
+    .bar i { width: 10px; height: 10px; border-radius: 50%; background: var(--stone); opacity: 0.5; }
+    .card { aspect-ratio: 85 / 55; }
+    .post { position: relative; width: 340px; height: 340px; overflow: hidden; }
+  </style>
+  <div class="frame-bot"><span class="micro">MATA Studio — Brand guidelines</span><span class="micro">Edition 01</span></div>
+</section>
+
+<!-- 17 CLOSING -->
+<section class="slide night">
+  <img class="photo" src="file:///home/user/matastudio/brand/photography/on-the-phone-bw.jpg" style="position:absolute;right:0;top:0;width:44%;height:100%;object-position:50% 30%" alt="">
+  <div class="frame-top" style="right:calc(44% + 112px)"><span class="micro">MATA Studio</span><span class="micro">17</span></div>
+  <div style="position:absolute;left:112px;top:0;bottom:0;width:calc(56% - 224px);display:flex;flex-direction:column;justify-content:center">
+    <h2 class="hl" style="font-size:96px;white-space:nowrap">Change the way<br><em>you’re seen.</em></h2>
+    <div class="rule" style="margin:64px 0 28px"></div>
+    <img src="file:///home/user/matastudio/brand/logos/mata-studio-lockup-paper.svg" style="width:340px">
+    <p class="micro muted" style="margin:22px 0 0;font-size:13px">Independent digital marketing studio · Dubai, UAE</p>
+  </div>
+</section>
+
+</body>
+</html>
